@@ -34,6 +34,30 @@
             color: white;
             font-size: 30px;
             margin-bottom: 25px;
+            position: relative;
+        }
+
+        .header a {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 42px;
+            height: 42px;
+            background-color: white;
+            color: #4f8b57;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 25px;
+            transition: 0.3s;
+        }
+
+        .header a:hover {
+            background-color: #c8e6c0;
+            transform: translateY(-50%) scale(1.1);
         }
 
         .kredo {
@@ -119,13 +143,11 @@
 
     <main class="container">
 
-      <header class="header">
-    ПОРТФОЛІО
+        <header class="header">
+            ПОРТФОЛІО
 
-    <a href="Page2.html">
-        →
-    </a>
-</header>
+            <a href="page2.html">→</a>
+        </header>
 
         <p class="kredo">
             Моє життєве кредо: люблю спати
@@ -138,7 +160,7 @@
             </div>
 
             <div class="information">
-                <p><strong>Імʼя та прізвище:</strong> Клименко Назарій</p>
+                <p><strong>Імʼя та прізвище:</strong>Клименко Назарій</p>
                 <p><strong>Дата народження:</strong> 27.10.2009</p>
                 <p><strong>Місце навчання:</strong> Ніжинський ліцей Ніжинсько міської ради при НДУ ім. М. Гоголя</p>
                 <p><strong>Мої захоплення:</strong> ігри, ШІ</p>
@@ -154,3 +176,4 @@
 
 </body>
 </html>
+
