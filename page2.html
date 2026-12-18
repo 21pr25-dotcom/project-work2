@@ -1,197 +1,142 @@
+
 <!DOCTYPE html>
-
 <html lang="uk">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <title>Портфоліо</title>
+    <title>Моя друга сторінка</title>
 
     <style>
-
         @import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap');
 
         * {
-
             box-sizing: border-box;
-
             font-family: 'Jost', sans-serif;
-
             letter-spacing: -1.5px;
-
         }
 
         body {
-
             margin: 0;
-
             min-height: 100vh;
-
             background-color: #c8e6c0;
-
         }
 
         .container {
-
             width: 85%;
-
             max-width: 900px;
-
             margin: 45px auto;
-
         }
 
         .header {
-
             width: 100%;
-
             padding: 20px;
-
             background-color: #4f8b57;
-
             text-align: center;
-
             color: white;
-
             font-size: 30px;
-
             margin-bottom: 25px;
+            position: relative;
+        }
 
+        .header a {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 42px;
+            height: 42px;
+            background-color: white;
+            color: #4f8b57;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 25px;
+            transition: 0.3s;
+        }
+
+        .header a:hover {
+            background-color: #c8e6c0;
+            transform: translateY(-50%) scale(1.1);
         }
 
         .kredo {
-
             text-align: center;
-
             font-size: 16px;
-
             color: #23452b;
-
             margin-bottom: 25px;
-
             font-weight: 300;
-
             letter-spacing: 0;
-
         }
 
         .content {
-
             display: flex;
-
             gap: 20px;
-
             width: 100%;
-
             align-items: stretch;
-
         }
 
         .photo {
-
             width: 30%;
-
             min-height: 300px;
-
             flex-shrink: 0;
-
             overflow: hidden;
-
         }
 
         .photo img {
-
             width: 100%;
-
             height: 300px;
-
             object-fit: cover;
-
             display: block;
-
         }
 
         .information {
-
             flex: 1;
-
             min-width: 0;
-
             min-height: 300px;
-
             padding: 20px;
-
             background-color: #eff9eb;
-
             color: #23452b;
-
             font-size: 22px;
-
         }
 
         .information p {
-
             margin-top: 0;
-
             margin-bottom: 16px;
-
         }
 
         .footer {
-
             width: 100%;
-
             padding: 12px;
-
             margin: 20px auto;
-
             background-color: #4f8b57;
-
             text-align: center;
-
             color: white;
-
             letter-spacing: 0;
-
         }
 
         @media (max-width: 600px) {
-
             .container {
-
                 width: 90%;
-
             }
 
             .content {
-
                 flex-direction: column;
-
             }
 
             .photo {
-
                 width: 100%;
-
             }
 
             .photo img {
-
                 height: 300px;
-
             }
 
             .information {
-
                 width: 100%;
-
             }
-
         }
-
     </style>
-
 </head>
 
 <body>
@@ -199,45 +144,36 @@
     <main class="container">
 
         <header class="header">
+            МОЯ ДРУГА СТОРІНКА
 
-            ПОРТФОЛІО
-
+            <a href="index.html">←</a>
         </header>
 
         <p class="kredo">
-
-            Моє життєве кредо: люблю спати
-
+            Інформація про мене
         </p>
 
         <section class="content">
 
             <div class="photo">
-
                 <img src="image2.jpg" alt="Моє фото">
-
             </div>
 
             <div class="information">
-
-                <p><strong>Моя улюблена справа:</strong> вайбкодінг</p>
-
+                <p><strong>Мої інтереси:</strong> ігри, технології</p>
+                <p><strong>Мої навички:</strong> робота з комп'ютером</p>
+                <p><strong>Мої цілі:</strong> розвиток та навчання</p>
+                <p><strong>Мої плани:</strong> саморозвиток</p>
                 <p><strong>Моя улюблена страва:</strong>борщ</p>
-
-                <p><strong>Хобі:</strong> спать</p>
-
             </div>
 
         </section>
 
         <div class="footer">
-
             2026 © klymenkonazarii
-
         </div>
 
     </main>
 
 </body>
-
 </html>
